@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <!-- Fox Battles emblem (original art for this game): a heraldic shield with a low-poly fox head,
+       two crossed magic staffs behind it and five gems in the class colours (fire, ice, lightning, earth, wind). -->
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34405f"/>
+      <stop offset="0.55" stop-color="#1a2136"/>
+      <stop offset="1" stop-color="#0c1020"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe29a"/>
+      <stop offset="0.45" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#c8561a"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5a32"/>
+      <stop offset="1" stop-color="#4a2c16"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="48%" r="50%">
+      <stop offset="0.55" stop-color="#ff8a2a" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbFire" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#fff2c2"/><stop offset="0.35" stop-color="#ff9a2e"/><stop offset="1" stop-color="#c2300c"/>
+    </radialGradient>
+    <radialGradient id="orbIce" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#f0fbff"/><stop offset="0.35" stop-color="#7fd0ff"/><stop offset="1" stop-color="#1c5fb8"/>
+    </radialGradient>
+    <radialGradient id="orbGlowF" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff9a2e" stop-opacity="0.8"/><stop offset="1" stop-color="#ff9a2e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGlowI" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fd0ff" stop-opacity="0.8"/><stop offset="1" stop-color="#7fd0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- warm aura behind everything -->
+  <circle cx="300" cy="300" r="300" fill="url(#aura)"/>
+
+  <!-- crossed staffs (behind the shield) -->
+  <g>
+    <line x1="92" y1="520" x2="470" y2="96" stroke="#2a1a0e" stroke-width="26" stroke-linecap="round"/>
+    <line x1="92" y1="520" x2="470" y2="96" stroke="url(#wood)" stroke-width="18" stroke-linecap="round"/>
+    <line x1="508" y1="520" x2="130" y2="96" stroke="#2a1a0e" stroke-width="26" stroke-linecap="round"/>
+    <line x1="508" y1="520" x2="130" y2="96" stroke="url(#wood)" stroke-width="18" stroke-linecap="round"/>
+    <!-- staff heads: gold claws holding glowing orbs -->
+    <circle cx="482" cy="82" r="62" fill="url(#orbGlowF)"/>
+    <path d="M452 118 L470 70 L486 112 L500 66 L512 116 Z" fill="url(#gold)" stroke="#5a2a0c" stroke-width="4"/>
+    <circle cx="482" cy="80" r="28" fill="url(#orbFire)" stroke="#ffd27a" stroke-width="3"/>
+    <circle cx="118" cy="82" r="62" fill="url(#orbGlowI)"/>
+    <path d="M148 118 L130 70 L114 112 L100 66 L88 116 Z" fill="url(#gold)" stroke="#5a2a0c" stroke-width="4"/>
+    <circle cx="118" cy="80" r="28" fill="url(#orbIce)" stroke="#e8f8ff" stroke-width="3"/>
+  </g>
+
+  <!-- shield: dark outline, gold rim, steel face -->
+  <path d="M300 62 L486 128 C486 300 430 438 300 540 C170 438 114 300 114 128 Z" fill="#0a0d18"/>
+  <path d="M300 76 L472 138 C470 298 418 424 300 520 C182 424 130 298 128 138 Z" fill="url(#gold)"/>
+  <path d="M300 94 L454 149 C451 290 403 406 300 494 C197 406 149 290 146 149 Z" fill="url(#steel)"/>
+  <!-- a soft shine on the upper-left of the steel -->
+  <path d="M300 94 L454 149 C452 200 446 240 436 276 C380 230 300 190 160 176 L146 149 Z" fill="#ffffff" opacity="0.06"/>
+
+  <!-- fox head (low-poly facets), filling the shield -->
+  <g transform="translate(300 282) scale(0.9) translate(-256 -270)">
+    <!-- ears -->
+    <polygon points="150,92 166,238 230,190" fill="#ff8a2a"/>
+    <polygon points="150,92 166,238 173,170" fill="#e2611a"/>
+    <polygon points="160,124 173,216 212,190" fill="#3a1c10"/>
+    <polygon points="362,92 346,238 282,190" fill="#e8731f"/>
+    <polygon points="362,92 346,238 339,170" fill="#c94f12"/>
+    <polygon points="352,124 339,216 300,190" fill="#3a1c10"/>
+    <!-- fur tufts at the cheeks -->
+    <polygon points="137,292 108,276 128,312 112,322 150,326" fill="#ff8a2a"/>
+    <polygon points="375,292 404,276 384,312 400,322 362,326" fill="#e8731f"/>
+    <!-- head -->
+    <polygon points="165,212 226,184 256,196 256,410 137,292" fill="#ff8a2a"/>
+    <polygon points="165,212 226,184 256,196 200,250" fill="#ffa64f"/>
+    <polygon points="137,292 165,212 200,250" fill="#f47c22"/>
+    <polygon points="347,212 286,184 256,196 256,410 375,292" fill="#e8731f"/>
+    <polygon points="347,212 286,184 256,196 312,250" fill="#f28330"/>
+    <polygon points="375,292 347,212 312,250" fill="#d9661a"/>
+    <!-- white cheeks and muzzle -->
+    <polygon points="137,292 204,300 256,410" fill="#fff4e6"/>
+    <polygon points="160,296 204,300 200,330" fill="#ffffff"/>
+    <polygon points="375,292 308,300 256,410" fill="#e9dccb"/>
+    <polygon points="224,326 256,312 256,410" fill="#fff4e6"/>
+    <polygon points="288,326 256,312 256,410" fill="#e9dccb"/>
+    <!-- forehead stripe -->
+    <polygon points="256,196 238,232 256,300 274,232" fill="#ffbe6a" opacity="0.7"/>
+    <!-- fierce eyes with an amber glow -->
+    <polygon points="186,258 238,268 206,286" fill="#1a0f0c"/>
+    <polygon points="326,258 274,268 306,286" fill="#1a0f0c"/>
+    <polygon points="200,266 226,270 210,279" fill="#ffc24a"/>
+    <polygon points="312,266 286,270 302,279" fill="#ffc24a"/>
+    <circle cx="214" cy="272" r="3.5" fill="#1a0f0c"/>
+    <circle cx="298" cy="272" r="3.5" fill="#1a0f0c"/>
+    <!-- nose -->
+    <polygon points="238,384 274,384 256,406" fill="#1a0f0c"/>
+    <polygon points="246,386 258,386 252,392" fill="#ffffff" opacity="0.5"/>
+  </g>
+
+  <!-- five class gems along the bottom of the rim: fire, ice, lightning, earth, wind -->
+  <g stroke="#3a1a08" stroke-width="3">
+    <polygon points="206,420 220,406 234,420 220,434" fill="#ff7a24"/>
+    <polygon points="238,452 252,438 266,452 252,466" fill="#6fd0ff"/>
+    <polygon points="286,476 300,462 314,476 300,490" fill="#b9a6ff"/>
+    <polygon points="334,452 348,438 362,452 348,466" fill="#c99a52"/>
+    <polygon points="366,420 380,406 394,420 380,434" fill="#7ff0b8"/>
+  </g>
+  <g fill="#ffffff" opacity="0.55">
+    <polygon points="214,416 220,410 224,414"/>
+    <polygon points="246,448 252,442 256,446"/>
+    <polygon points="294,472 300,466 304,470"/>
+    <polygon points="342,448 348,442 352,446"/>
+    <polygon points="374,416 380,410 384,414"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#ffe29a">
+    <path d="M60 300 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6z" opacity="0.8"/>
+    <path d="M540 290 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.7"/>
+    <path d="M300 18 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.7"/>
+  </g>
+</svg>
